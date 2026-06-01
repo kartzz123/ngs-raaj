@@ -61,8 +61,8 @@ RUN salmon index \
 # -------------------------------
 WORKDIR /data
 
-RUN prefetch  SRR33641968 --max-size u && \
-   fasterq-dump SRR33641968 -e 4 && \
+RUN prefetch  SRR31761370 --max-size u && \
+   fasterq-dump SRR31761370 -e 4 && \
 gzip *.fastq
 
 # -------------------------------
